@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHorizonte | Blog Ambiental</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f7f9f6;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #1e4620, #2e7d32);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-weight: 300;
+            color: #c8e6c9;
+            font-size: 1.1rem;
+        }
+
+        /* Layout Principal */
+        .container {
+            max-width: 1140px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 2.5rem;
+        }
+
+        /* Área dos Posts */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        article {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border-left: 5px solid #4caf50;
+        }
+
+        article h2 {
+            color: #1b5e20;
+            margin-bottom: 0.6rem;
+            font-size: 1.8rem;
+        }
+
+        .meta-info {
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        article p {
+            margin-bottom: 1.5rem;
+            color: #455a64;
+            text-align: justify;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+
+        .read-more:hover {
+            color: #1b5e20;
+            text-decoration: underline;
+        }
+
+        /* Barra Lateral (Sidebar) */
+        aside {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .sidebar-box {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .sidebar-box h3 {
+            color: #1b5e20;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e8f5e9;
+            padding-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .sidebar-box p {
+            font-size: 0.95rem;
+            color: #546e7a;
+        }
+
+        .sidebar-box ul {
+            list-style: none;
+        }
+
+        .sidebar-box ul li {
+            margin-bottom: 0.6rem;
+            border-bottom: 1px inherit #f1f1f1;
+        }
+
+        .sidebar-box ul li a {
+            color: #455a64;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .sidebar-box ul li a:hover {
+            color: #4caf50;
+            padding-left: 4px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b5e20;
+            color: #c8e6c9;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 800px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>EcoHorizonte</h1>
+        <p>Ideias, reflexões e soluções para um futuro sustentável</p>
+    </header>
+
+    <div class="container">
+        
+        <main>
+            <article>
+                <h2>O impacto do consumo consciente no lixo urbano</h2>
+                <div class="meta-info">Por Mariana Costa | Em 22 de Junho, 2026</div>
+                <p>A gestão de resíduos sólidos urbanos continua sendo um dos maiores desafios das metrópoles globais. Adotar o consumo consciente vai além de reciclar; trata-se de repensar a necessidade de compra e reduzir a geração de embalagens descartáveis logo na origem. Pequenas mudanças de hábito coletivas podem aliviar drasticamente a pressão sobre os aterros sanitários...</p>
+                <a href="#" class="read-more">Continuar lendo &rarr;</a>
+            </article>
+
+            <article>
+                <h2>Cidades Verdes: O papel da arborização no microclima</h2>
+                <div class="meta-info">Por Roberto Alves | Em 15 de Junho, 2026</div>
+                <p>O aumento das temperaturas globais tem intensificado o fenômeno das ilhas de calor nas áreas urbanas de alta densidade. Estudos recentes mostram que a implementação planejada de corredores verdes e parques florestais não apenas melhora a qualidade do ar, mas reduz a temperatura local em até 4°C, promovendo biodiversidade e bem-estar para a população...</p>
+                <a href="#" class="read-more">Continuar lendo &rarr;</a>
+            </article>
+        </main>
+
+        <aside>
+            <div class="sidebar-box">
+                <h3>Nossa Missão</h3>
+                <p>O EcoHorizonte é um espaço dedicado à conscientização ecológica. Acreditamos que a informação de qualidade é a ferramenta mais poderosa para a conservação da biodiversidade e o combate às mudanças climáticas.</p>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Editorias</h3>
+                <ul>
+                    <li><a href="#">🌱 Biodiversidade</a></li>
+                    <li><a href="#">⚡ Energia Renovável</a></li>
+                    <li><a href="#">🔄 Economia Circular</a></li>
+                    <li><a href="#">🏙️ Urbanismo Sustentável</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-box" style="background-color: #e8f5e9;">
+                <h3 style="border-bottom: 2px solid #c8e6c9;">Dica Verde</h3>
+                <p style="color: #2e7d32; font-style: italic;">"Substituir plásticos de uso único por alternativas duráveis evita que centenas de resíduos terminem nos oceanos. Comece hoje mesmo!"</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 EcoHorizonte. Desenvolvido com foco no futuro do planeta.</p>
+    </footer>
+
+</body>
+</html>
